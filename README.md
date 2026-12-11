@@ -9,6 +9,7 @@ Dans le cadre du module Reporting (S3 - 2026), notre société **GreenTech Solut
 * **Application Power BI Online :** [Ouvrir l'application](https://app.powerbi.com/links/Rg7luPmjId?ctid=a51a6642-5911-4306-a13c-f4731ab9c63f&pbi_source=linkShare)
 * **Maquette UX/UI (Canva) :** [Voir la maquette et la charte graphique](https://canva.link/2x6pp4u3um691xx)
 * **Vidéo de démonstration (YouTube) :** [Regarder la vidéo](https://youtu.be/yLDI3ZQuuK0)
+* **Liste Sharepoint :** [Voir le SharePoint](https://univlyon2fr.sharepoint.com/sites/powerBIenedis/SitePages/CollabHome.aspx)
 
 ---
 
